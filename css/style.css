@@ -31,6 +31,7 @@
     left: 0;
     right: 0;
     z-index: 99;
+    border-bottom: 1px solid #9a9aa023;
 }
 
 .navbar a {
@@ -72,7 +73,7 @@
 
 /* INICIO ANIMATION */
 .header-main h1 {
-    width: 50%;
+    width: 56%;
     font-size: 80px;
     line-height: 1.05;
     font-weight: 600;
@@ -137,4 +138,30 @@
 .btn-servicos:hover {
     background: red;
     color: white;
+}
+footer {
+    background-color: var(--bg-primary);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-top: 1px solid #9a9aa023;
+    padding: 2rem;
+}
+
+.navbar-footer a {
+    text-decoration: none;
+    color: var(--text-primary);
+    padding: 0px 10px;
+}
+
+.navbar-footer a:hover {
+    color: var(--text-secondary);
+    font-size: 1.2rem;
+}
+
+.direitos {
+    font-size: 0.9rem;
+    font-weight: 200;
+    color: var(--text-primary);
+    padding-top: 1rem;
 }
